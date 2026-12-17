@@ -3,7 +3,7 @@
   "short_name": "HİLAL AI",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0c141d",
-  "theme_color": "#101923",
-  "description": "HİLAL AI dijital şirket ofisi prototipi"
+  "background_color": "#09121b",
+  "theme_color": "#0a1119",
+  "lang": "tr"
 }
