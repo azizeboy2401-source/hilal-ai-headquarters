@@ -1,67 +1,75 @@
 <!doctype html>
 <html lang="tr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0a1119"><link rel="manifest" href="manifest.webmanifest">
-<title>HİLAL AI — Dijital Genel Merkez</title><link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b141d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>HİLAL AI | Dijital Genel Merkez</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="app">
-  <header class="topbar">
-    <button class="iconbtn" id="menuBtn" aria-label="Menü">☰</button>
-    <div><div class="eyebrow">HİLAL AI · DIGITAL HEADQUARTERS</div><strong id="pageTitle">Dijital Genel Merkez</strong></div>
-    <div class="online"><i></i> Merkez açık</div>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="hero-copy"><div class="eyebrow gold">KURUCUNUN MERKEZİ</div><h1>Şirketine<br><em>hoş geldin.</em></h1>
-      <p>Tek merkezden yönetilen üç bağımsız iş kolu. Departmanlara gir, ekibini gör, işleri takip et.</p>
-      <button class="goldbtn" data-go="office">Ofise gir <span>↗</span></button></div>
-      <div class="hero-seal"><div>H</div><small>ONE CORE<br>MANY EXPERTISES</small></div>
-    </section>
-    <section class="stats">
-      <article><small>İŞ KOLLARI</small><b>03</b><span>Bağımsız hedef</span></article>
-      <article><small>UZMANLIK ROLÜ</small><b>10</b><span>Tek Claude çekirdeği</span></article>
-      <article><small>ÇALIŞMA MODELİ</small><b>01</b><span>Merkezi koordinasyon</span></article>
-    </section>
-    <section class="section-head"><div><div class="eyebrow">INTERACTIVE FLOORPLAN</div><h2>Ofis kat planı</h2></div><span class="hint">Bir odaya dokun</span></section>
-    <section class="floorplan" id="floorplan">
-      <div class="floor-label">HİLAL AI · KAT 01</div>
-      <button class="room ceo" data-room="ceo"><span class="roomtag">01 · CEO</span><div class="desk">✦</div><b>Hilal'in Ofisi</b><small>Kurucu & son karar</small><span class="avatar goldav">H</span></button>
-      <button class="room board" data-room="board"><span class="roomtag">02 · MERKEZ</span><div class="table">◉</div><b>Yönetim & Toplantı</b><small>Claude koordinasyonu</small><span class="avatar">C</span></button>
-      <button class="room research" data-room="research"><span class="roomtag">03 · STRATEJİ</span><div class="desk">⌕</div><b>Araştırma Birimi</b><small>Veri · pazar · analiz</small><span class="avatar">A</span></button>
-      <button class="room lunera" data-room="lunera"><span class="roomtag">04 · STÜDYO</span><div class="art">✧</div><b>STUDIO LUNERA</b><small>Sanat & tasarım</small><span class="avatar rose">L</span></button>
-      <button class="room animation" data-room="animation"><span class="roomtag">05 · PRODÜKSİYON</span><div class="screen">▶</div><b>Animation Studios</b><small>Hikâye & animasyon</small><span class="avatar violet">A</span></button>
-      <button class="room media" data-room="media"><span class="roomtag">06 · MEDYA</span><div class="screen">◖</div><b>Digital Media</b><small>YouTube içerik kanalı</small><span class="avatar blue">M</span></button>
-      <button class="room finance" data-room="finance"><span class="roomtag">07 · FİNANS</span><div class="desk">₺</div><b>Finans & Ticaret</b><small>Bütçe · satış · rapor</small><span class="avatar">F</span></button>
-      <button class="room tech" data-room="tech"><span class="roomtag">08 · TEKNOLOJİ</span><div class="desk">⌘</div><b>Teknoloji & Sistem</b><small>Otomasyon · altyapı</small><span class="avatar blue">T</span></button>
-      <div class="corridor">ANA KORİDOR</div>
-    </section>
-    <section class="section-head"><div><div class="eyebrow">YOUR ORGANIZATION</div><h2>İş kolları</h2></div></section>
-    <section class="businesses">
-      <article class="business lunera-card"><div class="biz-no">01 / SANAT & TİCARET</div><h3>STUDIO LUNERA</h3><p>El yapımı sanat eserleri, dekoratif objeler ve e-ticaret markası.</p><button data-room="lunera">Stüdyoya git ↗</button></article>
-      <article class="business animation-card"><div class="biz-no">02 / ANİMASYON</div><h3>HİLAL ANIMATION STUDIOS</h3><p>Özgün hikâyeler, karakterler ve YouTube animasyon projeleri.</p><button data-room="animation">Stüdyoya git ↗</button></article>
-      <article class="business media-card"><div class="biz-no">03 / DİJİTAL MEDYA</div><h3>HİLAL DIGITAL MEDIA</h3><p>Bağımsız YouTube kanalı, araştırma, içerik ve yayın planı.</p><button data-room="media">Stüdyoya git ↗</button></article>
-    </section>
-    <section class="section-head"><div><div class="eyebrow">TEAM DIRECTORY</div><h2>Dijital ekip</h2></div><span class="hint">Uzmanlık rolleri</span></section>
-    <section class="team" id="team">
-      <article class="person"><div class="portrait goldav">H</div><div><b>Hilal</b><small>Kurucu · CEO</small></div><span class="status owner">Kurucu</span></article>
-      <article class="person"><div class="portrait">C</div><div><b>Claude</b><small>Merkez zekâ · Genel Müdür</small></div><span class="status core">Merkez</span></article>
-      <article class="person"><div class="portrait rose">L</div><div><b>Sanat Direktörü</b><small>LUNERA · Marka & ürün</small></div><span class="status role">Rol</span></article>
-      <article class="person"><div class="portrait violet">A</div><div><b>Animasyon Direktörü</b><small>Hikâye · karakter · prodüksiyon</small></div><span class="status role">Rol</span></article>
-      <article class="person"><div class="portrait blue">M</div><div><b>Medya Direktörü</b><small>İçerik · YouTube · yayın</small></div><span class="status role">Rol</span></article>
-      <article class="person"><div class="portrait">R</div><div><b>Araştırma Uzmanı</b><small>Pazar · kaynak · doğrulama</small></div><span class="status role">Rol</span></article>
-      <article class="person"><div class="portrait">F</div><div><b>Finans Uzmanı</b><small>Bütçe · maliyet · satış analizi</small></div><span class="status role">Rol</span></article>
-      <article class="person"><div class="portrait blue">T</div><div><b>Sistem Mimarı</b><small>Teknoloji · otomasyon</small></div><span class="status role">Rol</span></article>
-    </section>
-    <section class="command">
-      <div class="eyebrow gold">CLAUDE · COMMAND CENTER</div><h2>Merkeze talimat ver</h2><p>İsteğini yaz. Bu prototip talimatı kaydeder; Claude'a otomatik göndermez.</p>
-      <textarea id="commandText" placeholder="Örn. LUNERA için bu haftanın içerik planını hazırla..."></textarea>
-      <button class="goldbtn" id="saveCommand">Talimat taslağını kaydet ↗</button><div id="saved" class="saved"></div>
-    </section>
-    <footer>HİLAL AI · DIGITAL HEADQUARTERS <span>v0.2 · INTERACTIVE CONCEPT</span></footer>
-  </main>
-</div>
-<div class="modal" id="roomModal" aria-hidden="true"><div class="modal-card"><button class="close" id="closeModal">×</button><div class="eyebrow gold" id="modalEyebrow">DEPARTMAN</div><h2 id="modalTitle">Departman</h2><p id="modalDesc"></p><div class="modal-sub">BU ODANIN GÖREVLERİ</div><ul id="modalTasks"></ul><div class="modal-note">Bu odadaki çalışanlar şimdilik Claude tarafından temsil edilen uzmanlık rolleridir. Henüz bağımsız veya arka planda çalışan yapay zekâ ajanları değildir.</div></div></div>
+<header class="topbar">
+  <button class="menu" id="menuBtn" aria-label="Menüyü aç">☰</button>
+  <div><div class="eyebrow">HİLAL AI · DIGITAL HEADQUARTERS</div><strong>Dijital Genel Merkez</strong></div>
+  <span class="live"><i></i> Merkez açık</span>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow gold">KURUCUNUN MERKEZİ</div>
+  <div class="hero-grid">
+    <div><h1>Şirketine<br><em>hoş geldin.</em></h1>
+    <p>Üç bağımsız iş kolu. Tek merkezden koordinasyon. Departmanlara gir, ekibini gör, işleri takip et.</p>
+    <a class="primary" href="#office">Ofisi keşfet ↘</a></div>
+    <div class="monogram">H<span>ONE CORE<br>MANY EXPERTISES</span></div>
+  </div>
+  <div class="stats">
+    <div><b>03</b><span>İş kolu</span></div><div><b>10</b><span>Uzmanlık rolü</span></div><div><b>01</b><span>Merkezi koordinasyon</span></div>
+  </div>
+</section>
+
+<section id="office" class="section">
+  <div class="section-head"><div><div class="eyebrow">INTERACTIVE FLOORPLAN</div><h2>Ofis kat planı</h2></div><span class="hint">Bir odaya dokun</span></div>
+  <div class="floor-label">HİLAL AI · KAT 01 <span>10 çalışma birimi</span></div>
+  <div class="floorplan">
+    <button class="room ceo" data-room="ceo"><span class="room-no">01</span><b>CEO OFİSİ</b><small>Hilal · Kurucu & son karar</small><span class="avatar">H</span></button>
+    <button class="room core" data-room="core"><span class="room-no">02</span><b>MERKEZ & TOPLANTI</b><small>Claude · Genel koordinasyon</small><span class="avatar">C</span></button>
+    <button class="room strategy" data-room="strategy"><span class="room-no">03</span><b>STRATEJİ</b><small>Planlama · Yönetim</small></button>
+    <button class="room research" data-room="research"><span class="room-no">04</span><b>ARAŞTIRMA</b><small>Pazar · Rakip · İçgörü</small></button>
+    <button class="room finance" data-room="finance"><span class="room-no">05</span><b>FİNANS</b><small>Bütçe · Ticaret</small></button>
+    <button class="room lunera" data-room="lunera"><span class="room-no">06</span><b>STUDIO LUNERA</b><small>Sanat · Tasarım · E-ticaret</small></button>
+    <button class="room animation" data-room="animation"><span class="room-no">07</span><b>ANIMATION STUDIOS</b><small>Hikâye · Animasyon · YouTube</small></button>
+    <button class="room media" data-room="media"><span class="room-no">08</span><b>DIGITAL MEDIA</b><small>İçerik · Kanal · Yayın</small></button>
+    <button class="room creative" data-room="creative"><span class="room-no">09</span><b>YARATICI STÜDYO</b><small>Görsel · Metin · Fikir</small></button>
+    <button class="room tech" data-room="tech"><span class="room-no">10</span><b>TEKNOLOJİ & KALİTE</b><small>Sistem · Otomasyon · Kontrol</small></button>
+  </div>
+  <div class="room-detail" id="roomDetail" aria-live="polite">
+    <div class="detail-kicker">OFİS REHBERİ</div><h3>Bir oda seç</h3><p>Departmanın ekibini, sorumluluklarını ve çalışma akışını burada göreceksin.</p>
+  </div>
+</section>
+
+<section class="section">
+ <div class="section-head"><div><div class="eyebrow">COMPANY PORTFOLIO</div><h2>Üç iş kolu</h2></div></div>
+ <div class="business-grid">
+  <article><span class="pill">01 / SANAT & TİCARET</span><h3>STUDIO LUNERA</h3><p>El yapımı sanat eserleri, dekoratif objeler, seramik ve e-ticaret.</p><small>Kurucu: Hilal · Dijital koordinasyon: Claude</small></article>
+  <article><span class="pill">02 / ANİMASYON</span><h3>HİLAL ANIMATION STUDIOS</h3><p>Özgün animasyon evreni, senaryo geliştirme ve YouTube yayınları.</p><small>Yaratıcı üretim: Claude + Hilal onayı</small></article>
+  <article><span class="pill">03 / DİJİTAL YAYIN</span><h3>HİLAL DIGITAL MEDIA</h3><p>Ayrı YouTube kanalı için güncel, eğlenceli ve kalıcı içerikler.</p><small>İçerik stratejisi: Claude</small></article>
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-head"><div><div class="eyebrow">COMMAND CENTER</div><h2>Claude komuta merkezi</h2></div></div>
+ <div class="command">
+  <p>Görevini yaz. Claude için hazırlanmış talimatı kopyalayabilir veya kendi ana sohbetine gönderebilirsin.</p>
+  <textarea id="command" placeholder="Örnek: LUNERA için bu haftanın içerik planını hazırla..."></textarea>
+  <div class="actions"><button class="primary" id="copyBtn">Talimatı kopyala</button><button class="secondary" id="saveBtn">Taslağı kaydet</button></div>
+  <p class="note" id="feedback">Not: Bu prototip Claude'a otomatik bağlanmaz. Talimatı Claude uygulamasına sen iletirsin.</p>
+ </div>
+</section>
+<footer>HİLAL AI · DIGITAL HEADQUARTERS <span>v2.1 · Mobil uyumlu prototip</span></footer>
+</main>
+<nav class="bottom-nav"><a href="#">Merkez</a><a href="#office">Ofis</a><a href="#office">Departmanlar</a><a href="#command">Komuta</a></nav>
 <script src="app.js"></script>
 </body></html>

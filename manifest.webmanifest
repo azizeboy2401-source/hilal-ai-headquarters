@@ -1,9 +1,1 @@
-{
-  "name": "HİLAL AI Digital Headquarters",
-  "short_name": "HİLAL AI",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#09121b",
-  "theme_color": "#0a1119",
-  "lang": "tr"
-}
+{"name":"HİLAL AI Dijital Genel Merkez","short_name":"HİLAL AI","start_url":"./","display":"standalone","background_color":"#09121b","theme_color":"#0b141d"}
