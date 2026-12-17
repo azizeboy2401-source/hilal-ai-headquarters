@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101923">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HİLAL AI">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>HİLAL AI — Digital Headquarters</title>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">H</div><div><b>HİLAL AI</b><small>DIGITAL HEADQUARTERS</small></div></div>
+    <div class="side-label">MERKEZ</div>
+    <button class="nav active" data-page="overview">◈ <span>Genel Bakış</span></button>
+    <button class="nav" data-page="office">▦ <span>Sanal Ofis</span></button>
+    <button class="nav" data-page="departments">⌘ <span>Departmanlar</span></button>
+    <button class="nav" data-page="tasks">☷ <span>Görev Merkezi</span></button>
+    <button class="nav" data-page="command">✧ <span>Claude Komuta</span></button>
+    <div class="side-label">İŞ KOLLARI</div>
+    <button class="nav business" data-filter="lunera"><i class="dot gold"></i><span>STUDIO LUNERA</span></button>
+    <button class="nav business" data-filter="animation"><i class="dot lilac"></i><span>ANIMATION STUDIOS</span></button>
+    <button class="nav business" data-filter="media"><i class="dot mint"></i><span>DIGITAL MEDIA</span></button>
+    <div class="sidebar-bottom"><div class="status-dot"></div><span>Yerel prototip aktif</span><small>v0.1</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-brand" id="menuBtn">☰</button>
+      <div><small class="eyebrow">KURUCU PANELİ / HİLAL</small><h1 id="pageTitle">Genel Bakış</h1></div>
+      <div class="top-right"><span class="pill"><i class="status-dot"></i> Prototip modu</span><div class="avatar">H</div></div>
+    </header>
+
+    <section class="page show" id="overview">
+      <div class="welcome panel">
+        <div><span class="eyebrow gold-text">DİJİTAL GENEL MERKEZ</span><h2>Hoş geldin, Hilal.</h2><p>Şirketin üç iş kolunu tek merkezden tasarla, takip et ve yönet.</p><div class="welcome-actions"><button class="primary" data-goto="office">Ofisi keşfet <span>↗</span></button><button class="ghost" data-goto="command">Komut oluştur</button></div></div>
+        <div class="orb-wrap"><div class="orb"><span>H</span></div><div class="orb-caption">ONE CORE · MANY EXPERTISES</div></div>
+      </div>
+      <div class="metrics">
+        <article class="metric"><small>İŞ KOLLARI</small><strong>03</strong><span>Bağımsız hedefler</span></article>
+        <article class="metric"><small>UZMANLIK BİRİMLERİ</small><strong>10</strong><span>Tek Claude çekirdeği</span></article>
+        <article class="metric"><small>AÇIK GÖREVLER</small><strong id="openCount">04</strong><span>Yerel görev panosu</span></article>
+        <article class="metric"><small>BAŞLANGIÇ BÜTÇESİ</small><strong>₺0</strong><span>Ücretsiz öncelikli</span></article>
+      </div>
+      <div class="section-head"><div><span class="eyebrow">ŞİRKET PORTFÖYÜ</span><h2>İş kolları</h2></div><span class="muted">Bağımsız üretim · Ortak yönetim</span></div>
+      <div class="business-grid">
+        <article class="business-card lunera"><div class="card-top"><span class="tag">01 / SANAT & TİCARET</span><span>↗</span></div><div class="business-icon">✦</div><h3>STUDIO LUNERA</h3><p>Sanat, tasarım, el emeği ürünler ve e-ticaret markası.</p><div class="card-foot"><span>Marka kuruluşu</span><b>Kurulum aşaması</b></div></article>
+        <article class="business-card animation"><div class="card-top"><span class="tag">02 / FİKRÎ MÜLKİYET</span><span>↗</span></div><div class="business-icon">✧</div><h3>HİLAL ANIMATION STUDIOS</h3><p>Özgün animasyon evreni, karakterler ve YouTube dizisi.</p><div class="card-foot"><span>Ana yayın</span><b>YouTube</b></div></article>
+        <article class="business-card media"><div class="card-top"><span class="tag">03 / YAYINCILIK</span><span>↗</span></div><div class="business-icon">▶</div><h3>HİLAL DIGITAL MEDIA</h3><p>Animasyondan bağımsız, güncel ve eğlenceli YouTube kanalı.</p><div class="card-foot"><span>Gelir hedefi</span><b>İzlenme & reklam</b></div></article>
+      </div>
+      <div class="lower-grid">
+        <article class="panel"><div class="section-head compact"><div><span class="eyebrow">YÖNETİM</span><h2>Merkezî zekâ</h2></div><span class="tag green">TEK ANA MODEL</span></div><div class="claude-row"><div class="claude-symbol">✧</div><div><b>CLAUDE</b><small>Genel müdür · Uzmanlıkları koordine eder</small></div><span class="chevron">●</span></div><p class="muted small">Uzman çalışan kartları bu prototipte Claude'un görev rolleri olarak temsil edilir; ayrı ve bağımsız yapay zekâlar değildir.</p></article>
+        <article class="panel"><div class="section-head compact"><div><span class="eyebrow">SONRAKİ ADIM</span><h2>Kuruluş sırası</h2></div></div><ol class="steps"><li><b>Organizasyonu kesinleştir</b><small>Departmanlar ve roller</small></li><li><b>Görev akışını tanımla</b><small>İş kabulü, üretim, kontrol, onay</small></li><li><b>Claude bağlantısını kur</b><small>Güvenli sunucu ve API</small></li></ol></article>
+      </div>
+    </section>
+
+    <section class="page" id="office">
+      <div class="section-head"><div><span class="eyebrow">VIRTUAL HEADQUARTERS</span><h2>Sanal ofis</h2><p class="muted">Bir departman seçerek çalışma alanını aç.</p></div><span class="pill">Kat 01 · Yönetim</span></div>
+      <div class="office-scene">
+        <div class="office-header"><span>HİLAL AI CAMPUS</span><span>01 / 03 · ORGANİZASYON PLANI</span></div>
+        <div class="office-ceo"><span class="room-icon">♛</span><b>KURUCU OFİSİ</b><small>HİLAL · CEO</small></div>
+        <div class="office-core"><span class="room-icon">✧</span><b>CLAUDE</b><small>GENEL YÖNETİM & KOORDİNASYON</small></div>
+        <div class="room-grid">
+          <button class="room" data-dept="strategy"><span>◎</span><b>STRATEJİ</b><small>Yönetim & iş geliştirme</small></button>
+          <button class="room" data-dept="research"><span>⌕</span><b>ARAŞTIRMA</b><small>Pazar & trend analizi</small></button>
+          <button class="room" data-dept="finance"><span>◇</span><b>FİNANS</b><small>Bütçe & kârlılık</small></button>
+          <button class="room" data-dept="brand"><span>✦</span><b>MARKA & PAZARLAMA</b><small>Konumlandırma & büyüme</small></button>
+          <button class="room" data-dept="creative"><span>✧</span><b>YARATICI STÜDYO</b><small>Sanat & içerik</small></button>
+          <button class="room" data-dept="production"><span>▣</span><b>PRODÜKSİYON</b><small>Üretim & yayın</small></button>
+          <button class="room" data-dept="technology"><span>⌘</span><b>TEKNOLOJİ</b><small>Yazılım & otomasyon</small></button>
+          <button class="room" data-dept="quality"><span>⬡</span><b>KALİTE & GÜVENLİK</b><small>Kontrol & uyumluluk</small></button>
+        </div>
+        <div class="office-footer">STUDIO LUNERA <i></i> ANIMATION STUDIOS <i></i> DIGITAL MEDIA</div>
+      </div>
+      <div class="note">Bu, etkileşimli bir organizasyon planıdır; 3D gezilebilir mimari simülasyon henüz sonraki geliştirme aşamasıdır.</div>
+    </section>
+
+    <section class="page" id="departments">
+      <div class="section-head"><div><span class="eyebrow">ORGANIZATION</span><h2>Departmanlar</h2><p class="muted">Ortak merkezî birimler ve iş kolu ekipleri.</p></div></div>
+      <div class="department-list" id="departmentList"></div>
+    </section>
+
+    <section class="page" id="tasks">
+      <div class="section-head"><div><span class="eyebrow">WORKFLOW ENGINE</span><h2>Görev merkezi</h2><p class="muted">Görevleri kaydet, departmanlara ata ve durumlarını izle.</p></div><button class="primary" id="addTaskBtn">＋ Yeni görev</button></div>
+      <div class="task-board">
+        <div class="task-column"><div class="column-title"><span>GELEN</span><b id="count-inbox">0</b></div><div id="inbox" class="task-stack"></div></div>
+        <div class="task-column"><div class="column-title"><span>DEVAM EDİYOR</span><b id="count-doing">0</b></div><div id="doing" class="task-stack"></div></div>
+        <div class="task-column"><div class="column-title"><span>KONTROL / ONAY</span><b id="count-review">0</b></div><div id="review" class="task-stack"></div></div>
+        <div class="task-column"><div class="column-title"><span>TAMAMLANDI</span><b id="count-done">0</b></div><div id="done" class="task-stack"></div></div>
+      </div>
+      <div class="note">Görevler bu prototipte yalnızca bu cihazın tarayıcısında saklanır. Henüz Claude'a otomatik gönderilmez veya başka cihazlarla eşitlenmez.</div>
+    </section>
+
+    <section class="page" id="command">
+      <div class="section-head"><div><span class="eyebrow">COMMAND DESK</span><h2>Claude komuta merkezi</h2><p class="muted">Şirket için talimat taslağı oluştur.</p></div><span class="pill">Bağlantı bekliyor</span></div>
+      <div class="command-layout">
+        <div class="panel command-panel"><div class="claude-row"><div class="claude-symbol">✧</div><div><b>CLAUDE · ANA KOORDİNATÖR</b><small>Tek merkezî zekâ / tüm departmanlar</small></div></div><label for="commandText">CEO TALİMATI</label><textarea id="commandText" placeholder="Örn. LUNERA için Instagram kuruluş planını hazırla. Hedefleri, görevleri ve gerekli onayları çıkar..."></textarea><div class="form-row"><select id="commandDept"><option value="all">Tüm şirket</option><option value="lunera">STUDIO LUNERA</option><option value="animation">ANIMATION STUDIOS</option><option value="media">DIGITAL MEDIA</option></select><button class="primary" id="saveCommand">Talimatı kaydet ↗</button></div><p class="muted tiny">Bu buton talimatı yerel taslak olarak kaydeder. Claude API bağlantısı henüz kurulmadı.</p></div>
+        <div class="panel"><span class="eyebrow">YETKİ MODELİ</span><h3>Önce güven, sonra otomasyon.</h3><ul class="permission-list"><li><b>Bağımsız:</b> araştırma, taslak, analiz, planlama.</li><li><b>Onay gerekli:</b> para harcama, yayınlama, müşteri taahhüdü, sözleşme.</li><li><b>Denetim:</b> her çıktı kalite kontrolünden geçer.</li></ul><div class="connection"><span class="status-dot idle"></span><div><b>Claude API</b><small>Henüz bağlı değil</small></div></div></div>
+      </div>
+      <div class="panel saved-commands"><div class="section-head compact"><h3>Kaydedilen talimat taslakları</h3><span class="muted tiny">Bu cihazda</span></div><div id="commandList" class="empty">Henüz talimat yok.</div></div>
+    </section>
+  </main>
+</div>
+
+<dialog id="taskDialog"><form method="dialog" id="taskForm"><div class="dialog-head"><div><span class="eyebrow">WORKFLOW</span><h2>Yeni görev</h2></div><button class="close" value="cancel">×</button></div><label>Görev adı<input id="taskName" required maxlength="90" placeholder="Görevin kısa adı"></label><label>İş kolu<select id="taskBusiness"><option value="lunera">STUDIO LUNERA</option><option value="animation">ANIMATION STUDIOS</option><option value="media">DIGITAL MEDIA</option><option value="shared">Ortak merkez</option></select></label><label>Departman<input id="taskDepartment" placeholder="Örn. Pazarlama"></label><label>Öncelik<select id="taskPriority"><option>Normal</option><option>Yüksek</option><option>Acil</option></select></label><button class="primary full" value="default" id="createTask">Görevi oluştur</button></form></dialog>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>

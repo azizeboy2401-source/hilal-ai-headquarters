@@ -1,0 +1,9 @@
+{
+  "name": "HİLAL AI Digital Headquarters",
+  "short_name": "HİLAL AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c141d",
+  "theme_color": "#101923",
+  "description": "HİLAL AI dijital şirket ofisi prototipi"
+}
